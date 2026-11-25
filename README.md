@@ -1,8 +1,8 @@
-# chmod Calculator
+# chmod Permission Grid
 
 A Unix file-permission calculator. Toggle read, write, and execute for owner, group, and other in a 3x3 grid, and watch the octal value (like 755) and the symbolic string (like rwxr-xr-x) stay in sync. Every representation is editable and drives the others. Runs entirely in your browser, no server, no tracking, no external dependencies.
 
-**Live demo:** https://0xelitesystem.github.io/chmod-calculator/
+**Live demo:** https://0xelitesystem.github.io/chmod-permission-grid/
 
 ## Features
 
@@ -44,8 +44,8 @@ Part of a catalog of single-file browser tools and plain-language references, al
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/chmod-calculator
-cd chmod-calculator
+git clone https://github.com/0xelitesystem/chmod-permission-grid
+cd chmod-permission-grid
 ```
 
 Open `index.html` in a browser, or serve the folder with `python -m http.server 8000` and visit http://localhost:8000.
